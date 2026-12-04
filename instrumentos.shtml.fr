@@ -1,0 +1,23 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html><head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<title>Les instruments</title>
+   <link href="style.css" type="text/css" rel="stylesheet"></head>
+  <body>
+	  <!--#include virtual="header.shtml" -->
+	  <!--#include virtual="menu.html" -->
+	  <!--#include virtual="menuinst.fr.html" -->
+	<div id="corps">
+	  <h2>Les instruments</h2>
+<p>
+<img src="images/instrumentos.jpg" border="0" alt="les instruments"  style="float: left;">
+Les instruments que l'on vend et sur lequels les luthiers travaillent sont ceux 
+de la famille du violon, depuis les instruments baroques: la viole de gambe,
+viola da brccio, etc. Dans l'atelier sont proposés les service de vente, de restauration
+ et de fabrication sur commande de n'importe quel de ces instruments. Si vous souhaitez
+  acquérir un instrument, vous avez les choix parmi un neuf, un ancien (restauré, monté 
+  et mis au point dans l'atelier) ou bien d'un moderne qui sera fabriqué artisanalement 
+  par les luthiers dans l'atelier.
+</p> </div>
+<!--#include virtual="footer.shtml" -->
+  </body></html>

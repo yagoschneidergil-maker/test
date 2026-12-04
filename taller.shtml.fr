@@ -1,0 +1,27 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html><head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<title>L'atelier</title>
+   <link href="style.css" type="text/css" rel="stylesheet"></head>
+  <body>
+	  <!--#include virtual="header.shtml" -->
+	  <!--#include virtual="menu.html" -->
+<div id="corps">
+<h2>L'atelier</h2>
+<p>horaires</p>
+<p> du lundi au vendredi 10:00-14:00 16:00-20:00</p>
+<p> le samedi 10:00-14:00 et l'aprés midi sur rendez-vous</p>
+<p>
+
+La boutique-atelier se trouve en pleine vieille ville au centre de Valencia, 
+dans le quartier de Velluters, à quelques pas du Marché Central, de la Lonja 
+(Halle de la Soie) et des tours de Quart (l'une des portes de l'ancien rempart). 
+Le local possède une grande vitrine derrière laquelle on peut voir quelques-uns des instruments qui sont
+ en vente ou en réparation; en même temps on observe Julien à la tâche, puisque leur établi se trouve
+  à l'avant de l'atelier pour profiter de la lumière qui arrive de l'extérieur à travers la vitrine.
+
+
+</p>
+</div>
+<!--#include virtual="footer.shtml" -->
+  </body></html>

@@ -1,0 +1,47 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<HTML>
+  <HEAD>
+    <META http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <META name="generator" content="igal 1.4 freshmeat.net/projects/igal">
+    <TITLE>violin4*4.firmado:chipot.vuillaume</TITLE>
+    <LINK rel="stylesheet" type="text/css" href="../style.css">
+    <LINK rel="contents" href="index.shtml">
+    <LINK rel="next" href="13.shtml" title="violin4/4: tcheco">
+    <LINK rel="previous" href="11.shtml" title="violin4/4 firmado collenot">
+    <SCRIPT type="text/javascript" language="javascript" defer>
+       <!--
+       if (document.images)    {
+          Image1          = new Image();
+          Image1.src      = ".slide_violin4*4.tcheco.jpg";
+       }       //-->   
+    </SCRIPT>
+  </HEAD>
+
+  <BODY>
+<!--#config errmsg=""-->
+<!--#include virtual="/header.shtml"-->
+<!--#include virtual="/menu.html"-->
+<!--#include virtual="/menuinst.html"-->
+<DIV class="menu2">
+      <A href="index.shtml">Index</A> &nbsp; &nbsp; &nbsp;
+      <A href="11.shtml" title="violin4/4 firmado collenot">&lt;&lt; Prev</A>&nbsp; &nbsp;
+      <A href="13.shtml" title="violin4/4: tcheco">Next &gt;&gt;</A>
+</div>
+<div id="corps">
+    <DIV class="center">
+      <TABLE bgcolor="#ffffff" cellspacing=0 cellpadding=4>
+        <TR>
+          <TD class="slide">
+            <A href="violin4*4.firmado:chipot.vuillaume.jpg"><IMG src=".slide_violin4*4.firmado:chipot.vuillaume.jpg" width=300 height=450 alt="violin4*4.firmado:chipot.vuillaume" title="click to see full-size" border=0></a>
+          </TD>
+        </TR>
+      </TABLE>
+
+      <P class="center">violin4/4 firmado:Chipot Vuillaume&nbsp;&nbsp;&nbsp;(12/17)</P>
+     <!--#include virtual="violin4*4.firmado:chipot.vuillaume.inc"-->
+    </DIV>
+</div>
+<!--#include virtual="/footer.shtml"-->
+  </BODY>
+</HTML>

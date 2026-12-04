@@ -1,0 +1,50 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html><head><title>École de lutherie de Mirecourt</title>    
+<meta http-equiv="Content-Type" content="text/htm; charset=UTF-8" >
+    <link href="style.css" type="text/css" rel="stylesheet"></head>
+<body>
+<!--#include virtual="header.shtml" -->
+<!--#include virtual="menu.html" -->
+<div id="corps">
+<H2>L'école de lutherie de Mirecourt
+</H2>
+<P>La ville de Mirecourt a été depuis le XVII<sup>ième</sup> siècle tant un centre de la Lutherie que 
+de son apprentissage (les jeunes y accèdent à la connaissance du travail en tant qu'apprentis dans 
+les ateliers) <br>
+L'école en tant que telle est née en 1970 grace à la persistance du luthier Étienne Vatelot
+</p>
+<p>
+Peut accéder à cette école toute personne qui a dépassé le niveau
+de Baccalauréat (il n'existe pas de limite d'âge, mais on donne
+préférence aux jeunes qui viennent de compléter ces études). Une
+condition fondamentale est la pratique d'un instrument (il n'est pas
+indispensable qu'il s'agisse de corde frottée) ou de la chanson. D'autre part,
+on requiert aussi de bonnes connaissances de français, puisque toutes
+les classes sont distribuées dans cette langue.
+</p>
+<P>
+L'école propose une formation de trois années. La première d'elles 
+est composée de 24 heures par semaine de pratiques en atelier pour apprendre la
+fabrication d'un violon en blanc (sans vernis), ainsi que la
+technologie et l'aiguisage des outils. Cette première année comprend 
+aussi 10 heures par semaine d'enseignement général et
+artistique, et la pratique d'instruments à cordes frottées . 
+Pendant les deux années suivantes, les élèves acquièrent le reste des connaissances théorique/pratiques en rapport
+ avec la fabrication des intruments (en l'occurence le vernis, l'assemblage, etc. )
+ De plus il effectuent la conception et la réalisation individuelle d'un
+instrument. Pendant la troisième année on acquiert aussi des
+notions de réstauration . </p>
+<p>Pour accéder à l'École de lutherie on doit remplir la fiche
+d'inscription qui apparaît dans la page web. Chaque année sont
+présélectionnés quelque 20 candidats qui pendant le mois de mai
+doivent se présenter à Mirecourt pour passer un entretien et divers
+essais d'aptitude. &Agrave; peu près 10 élèves sont admis chaque année.</P>
+<P>Pour plus d'informations vous pouvez visiter la page de l'école : </P>
+<P><a href="http://ecole-lutherie.org/">ecole-lutherie.org</a></P>
+<P><I><B>5,
+avenue Graillet&nbsp; &nbsp;BP 109&nbsp; &nbsp;F - 88503 Mirecourt
+Cedex (France)<BR>T&eacute;l. : 33 (0)3 29 37 06 33&nbsp; &nbsp;
+&nbsp;Fax. : 33 (0)3 29 37 18 97</B></I></P></div>
+<!--#include virtual="footer.shtml" -->
+</body>
+</html>

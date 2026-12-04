@@ -1,104 +1,65 @@
-<!DOCTYPE html>
-<html lang="fr">
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Pour Manon</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      user-select: none;
-      -webkit-user-select: none;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    html, body {
-      margin: 0;
-      padding: 0;
-      width: 100%;
-      height: 100%;
-      background-color: #000000;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      overflow: hidden;
-      cursor: pointer;
-      touch-action: manipulation;
-      font-family: 'Georgia', serif;
-    }
-
-    #heart-container {
-      opacity: 0;
-      transform: scale(0.7);
-      transition: opacity 1.2s ease, transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
-      pointer-events: none;
-      width: min(85vw, 420px);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    #heart-container.visible {
-      opacity: 1;
-      transform: scale(1);
-      animation: heartbeat 1.8s ease-in-out 1.2s infinite;
-    }
-
-    svg {
-      width: 100%;
-      height: auto;
-      filter: drop-shadow(0 0 28px rgba(255, 30, 86, 0.65));
-    }
-
-    .heart-text {
-      fill: #ffffff;
-      font-size: 23px;
-      font-weight: bold;
-      text-anchor: middle;
-      dominant-baseline: middle;
-      letter-spacing: 0.5px;
-    }
-
-    @keyframes heartbeat {
-      0%, 100% { transform: scale(1); }
-      15% { transform: scale(1.06); }
-      30% { transform: scale(1); }
-      45% { transform: scale(1.04); }
-      60% { transform: scale(1); }
-    }
-  </style>
+<title>luthier Schneider </title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <META NAME="robots" CONTENT="index,follow">
+    <META NAME="description" CONTENT="Presentación del taller ; Los instrumentos ; La escuela de luthería de Mirecourt ; Historia de los instrumentos de cuerda frotada en Occidente">
+    <META NAME="keywords" CONTENT="valencia,violin,viola,violonchelo,contrabajo,arco,viola de gamba,luthier,violero,violeros,mirecourt,luthiers,luthieres,instrumentos,cuerdas,schneider,construccion,teresa,lutheria,stradivarius,tourte,vuillaume,frances,italiano,español,diapason,carmen,velluters,lonja,mercado,musica,restauracion,cerdas">
+    <meta name="author" content="julien">
+    <link href="style.css" type="text/css" rel="stylesheet">
 </head>
 <body>
-
-  <div id="heart-container">
-    <svg viewBox="0 0 300 270" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <radialGradient id="heartGrad" cx="50%" cy="40%" r="60%">
-          <stop offset="0%" stop-color="#ff4d6d"/>
-          <stop offset="65%" stop-color="#d90429"/>
-          <stop offset="100%" stop-color="#800f2f"/>
-        </radialGradient>
-      </defs>
-      <path fill="url(#heartGrad)" d="M150 245 C150 245 25 165 25 85 C25 45 55 18 92 18 C118 18 139 32 150 52 C161 32 182 18 208 18 C245 18 275 45 275 85 C275 165 150 245 150 245 Z"/>
-      <text x="150" y="112" class="heart-text">Manon</text>
-      <text x="150" y="142" class="heart-text">je t'aime</text>
-    </svg>
+  <div id="header">
+  <!-- <H1><img src="band.png" alt="Julien"> <i></i></H1> -->
   </div>
 
-  <script>
-    let clicks = 0;
-    const targetClicks = 20;
-    const heart = document.getElementById('heart-container');
+<div class="menu">
+  <a href="index.html">Presentaci&oacute;n</a> 
+  <a href="taller.html">El taller</a>
+  <a href="contacts.html">Contacto</a>
+  <a href="el.html">Escuela de luther&iacute;a de Mirecourt</a>
+  <a href="instrumentos.html">Los instrumentos</a>
+  <a href="consejos.html">Algunos consejos para la conservaci&oacute;n de su instrumento</a>
+  <a href="curriculum.html">Curriculum Vitae</a>
+  </div>
 
-    document.body.addEventListener('click', () => {
-      if (clicks >= targetClicks) return;
-      clicks++;
-      if (clicks === targetClicks) {
-        heart.classList.add('visible');
-        document.body.style.cursor = 'default';
-      }
-    });
-  </script>
+  <div id="corps">
+    <p><br><br>La palabra "luthier" es un término amplio, que definía primero a quien construyó los laúdes y violas, luego los violines. Hoy el &#8220;luthier&#8221; es quién trabaja en la fabricación de instrumentos en general.</p>
 
+    <p style="margin-bottom: 0cm;">Ser luthier es tener un solo oficio: es ser un especialista. Sin embargo el luthier es un poco escultor, un poco ebanista, pulidor, leñador, tornero y comerciante. También es, a veces, restaurador, historiador, perito o acústico...<br>
+    Todas esas competencias, el luthier las pone al servicio del músico. Es el arquitecto de la voz del instrumento... Dimensión ademas, que hace de este oficio un trabajo particularmente interesante, apasionante...</p>
+
+    <p style="margin-bottom: 0cm;"><br></p>
+
+    <p style="margin-bottom: 0cm;">Julien Schneider es especialista en la constucción y la restauración de los instrumentos del cuarteto de cuerdas frotadas.(violín, viola, violonchelo, y contrabajo)</p>
+
+    <br>
+
+    <p>Horarios:<br>
+    Lunes a Viernes: 10:00 a 2:00 tarde de 5:00 a 8:00<br>
+    Sábado con cita concertada</p>
+
+    <table class="photo" style="display: inline;">
+      <tbody><tr><td class="photo"><img src="images/27.jpg" alt="Julien"></td></tr>
+    </tbody></table>
+    <img src="images/001_21.jpg" class="photo" alt="Violons">
+  </div>
+
+  <div id="footer">
+  </div>
 </body>
 </html>
+```[cite: 7, 8, 9, 10, 11]
+
+### Comment remplacer `index.html` maintenant
+
+1. Ouvrez le fichier `index.html` qui se trouve à la racine de votre dossier local `test` (dans l'Explorateur Windows) avec le Bloc-notes.
+2. Remplacez tout son contenu par le code ci-dessus, puis enregistrez (`Ctrl + S`).
+3. Vous pouvez tester en double-cliquant sur `index.html` pour voir l'aperçu dans votre navigateur.
+
+---
+
+### Fichier suivant à me coller : `taller.php`
+
+Dès que `index.html` est enregistré, collez ici le contenu de **`taller.php`** pour que je vous génère **`taller.html`** !

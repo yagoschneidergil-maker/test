@@ -1,0 +1,24 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html><head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<title>Instruments</title>
+   <link href="style.css" type="text/css" rel="stylesheet"></head>
+  <body>
+	  <!--#include virtual="header.shtml" -->
+	  <!--#include virtual="menu.html" -->
+	   <!--#include virtual="menuinst.html" -->
+	<div id="corps">
+	  <h2>Instruments</h2>
+<p>
+<img src="images/instrumentos.jpg" border="0" alt="The instruments" style="float: left;">
+The instruments which one sell and on which the violin makers work
+are those of the family of the violin, from the instruments baroques:
+the viola of gamba, violas da braccio (arm viola), etc. In the workshop one
+proposes a service of sale, restoration and manufacture on order of
+any of these instruments. If you wish to acquire an instrument, you
+have the choices among new, old (restored, gone up and developed in
+the workshop) or modern who will be manufactured artisanalement by
+the violin makers in the workshop.
+</p> </div>
+<!--#include virtual="footer.shtml" -->
+  </body></html>

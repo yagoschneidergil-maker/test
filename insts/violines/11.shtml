@@ -1,0 +1,47 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<HTML>
+  <HEAD>
+    <META http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <META name="generator" content="igal 1.4 freshmeat.net/projects/igal">
+    <TITLE>violin4*4.firmado.Matthieu.Legros</TITLE>
+    <LINK rel="stylesheet" type="text/css" href="../style.css">
+    <LINK rel="contents" href="index.shtml">
+    <LINK rel="next" href="1.shtml" title="violin3/4 de marca:Sielam  precio 350 euros (con arco y funda)">
+    <LINK rel="previous" href="10.shtml" title="violon4/4 del taller Schneider-Legros precio: 3000 euros">
+    <SCRIPT type="text/javascript" language="javascript" defer>
+       <!--
+       if (document.images)    {
+          Image1          = new Image();
+          Image1.src      = ".slide_violin3*4.de.marca:sielam.jpg";
+       }       //-->   
+    </SCRIPT>
+  </HEAD>
+
+  <BODY>
+<!--#config errmsg=""-->
+<!--#include virtual="/header.shtml"-->
+<!--#include virtual="/menu.html"-->
+<!--#include virtual="/menuinst.html"-->
+<DIV class="menu2">
+      <A href="index.shtml">Index</A> &nbsp; &nbsp; &nbsp;
+      <A href="10.shtml" title="violon4/4 del taller Schneider-Legros precio: 3000 euros">&lt;&lt; Prev</A>&nbsp; &nbsp;
+      <A href="1.shtml" title="violin3/4 de marca:Sielam  precio 350 euros (con arco y funda)">Next &gt;&gt;</A>
+</div>
+<div id="corps">
+    <DIV class="center">
+      <TABLE bgcolor="#ffffff" cellspacing=0 cellpadding=4>
+        <TR>
+          <TD class="slide">
+            <A href="violin4*4.firmado.Matthieu.Legros.jpg"><IMG src=".slide_violin4*4.firmado.Matthieu.Legros.jpg" width=300 height=450 alt="violin4*4.firmado.Matthieu.Legros" title="click to see full-size" border=0></a>
+          </TD>
+        </TR>
+      </TABLE>
+
+      <P class="center">violin4/4 del taller Schneider-Legros  precio: 3000 euros&nbsp;&nbsp;&nbsp;(11/11)</P>
+     <!--#include virtual="violin4*4.firmado.Matthieu.Legros.inc"-->
+    </DIV>
+</div>
+<!--#include virtual="/footer.shtml"-->
+  </BODY>
+</HTML>

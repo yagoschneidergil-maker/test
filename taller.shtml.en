@@ -1,0 +1,27 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html><head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<title>stringed-instrument trade workshop</title>
+   <link href="style.css" type="text/css" rel="stylesheet"></head>
+  <body>
+	  <!--#include virtual="header.shtml" -->
+	  <!--#include virtual="menu.html" -->
+<div id="corps">
+<h2>The workshop</h2>
+<p>
+<img src="images/barnices.jpg" border="0" alt="vernis"  style="float: left;">
+The shop-workshop is as a full old woman city in the center of
+Valencia, in the district of Velluters. With some steps of the Central
+Market, of Lonja (Market of Silk) and turns of Quarter (one of the
+doors of the old rampart). The room posede a large window derriere
+which one can see some of the instruments which are on sale or in
+repair; at the same time one observes Julien with the
+task, since their bench is in front of the workshop to benefit from
+the light which arrives of the exterior through the window.
+<img src="images/trabajando.jpg" width="400" height="300" border="0" alt="luthieres trabajando" style="float: right;">
+<img src="images/escaparate.jpg" width="400" height="300" border="0" alt="a traves del escaparate" style="float: left;">
+
+</p>
+</div>
+<!--#include virtual="footer.shtml" -->
+  </body></html>

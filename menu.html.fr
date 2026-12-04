@@ -1,0 +1,9 @@
+<div class="menu">
+<a href="/">Présentation</a> 
+<a href="/taller.shtml">l'Atelier</a>
+<a href="/contacts.shtml">Contacts</a>
+<a href="/el.shtml">L'&Eacute;cole de lutherie de Mirecourt</a>
+<a href="/instrumentos.shtml">Les instruments</a>
+<a href="/consejos.shtml">Quelques conseil pour la conservation de votre instrument (es)</a>
+<a href="/hist.inst.shtml">Histoire des instruments à corde en occident</a>
+</div>

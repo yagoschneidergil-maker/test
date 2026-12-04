@@ -1,0 +1,87 @@
+@media screen, tv {
+BODY { background-image: url("images/fondweb3.jpg");  
+background-repeat: repeat-y;
+background-attachment: fixed; 
+color: #FFFFE0; 
+font-family: verdena,arial,serif; 
+margin-left: 270px;
+} 
+P { display: block; }
+a:link { color: #AFCFFF;  padding: 0.2em; } 
+a:visited { color: #AFCFA0; padding: 0.2em; } 
+a:hover { color: #FFFFAA; background-color: #000000; border-style: #FF3030 thin dashed; text-decoration: none; padding: 0.2em;  } 
+a:active { padding: 0.2em; }
+.menu a { padding: 4pt; padding-left:45px;  line-height: 28pt; margin: 3pt;  border: solid #666640 thin; background-image : url("images/pj.jpg"); font-size: 14pt; color: #FFFFB0; background-color: #33043B; text-decoration:none; background-repeat:no-repeat; }
+.menu a:hover { background-image : url("/images/pj.jpg"); border-color: #ffffff; color: #ffffff; background-color: #000000; }
+.menu2 a { padding: 4pt;padding-left:45px; margin: 5pt; line-height: 28pt; border: solid #804050 thin; background-image : url("images/pj.jpg"); font-size: 14pt; color: #F0FFEF; background-color: #33043B; text-decoration:none; background-repeat:no-repeat; }
+.menu2 a:hover { background-image : url("images/pj.jpg"); border-color: #ffffff; color: #ffffff; background-color: #000000; }
+#header H1 { background-color: black; text-transform: capitalize; }
+#footer { background-color: black;
+	font-size: small; }
+#corps { padding: 0.71em; margin: 0.7em;   }
+#corps img {	padding: 0.2em; 
+	border: 5pt;
+	border-color: black;
+	background-color: #33043B;
+	margin: .8em; }
+#corps P { text-align: justify; }
+.legende { text-align: right;
+	padding-right: 1em;
+ 	font-style: italic; 
+   background-color: black;	}
+   .legende a {  color: #FFFF80; text-decoration: none;}
+   
+   }
+}
+
+@media print {
+#corps { padding: 0.71em; margin: 0.7em;   }
+#corps img {	padding: 0.2em; 
+	border: 5pt;
+	margin: .8em; }
+.menu { display: none;	}
+#footer { display: none;	}
+}
+
+H2 {
+text-transform: capitalize;
+}
+
+.center {
+  text-align: center;
+}
+
+.center table {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.small {
+  font-size: 75%;
+}
+
+.large {
+  font-size: 200%;
+}
+
+.tiled {
+  background-image: url(".tile.png");
+  background-repeat: repeat-x;
+  background-color: #000000;
+  padding: 0;
+}
+
+.thumb {
+  background-color: #000000;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.slide {
+  background-color: #ffffff;
+  text-align: center;
+  vertical-align: middle;
+}
+
+

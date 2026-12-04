@@ -1,0 +1,80 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<HTML>
+  <HEAD>
+    <META http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <META name="generator" content="igal -y 130 -bigy 450 -C">
+    <TITLE>Index of Pictures</TITLE>
+    <LINK rel="stylesheet" type="text/css" href="../style.css">
+  </HEAD>
+
+  <BODY>
+<!--#include virtual="/header.shtml"-->
+<!--#include virtual="/menu.html"-->
+<!--#include virtual="/menuinst.html"-->
+    <H2>Violines</H2>
+    <P>
+<p>Tenemos violines de todos los tamaños<br>primer precio:215 euros con arco y funda</p>
+    <DIV class="center">
+    <!-- **** please do NOT modify the next line or below it **** -->
+    <!-- ********** -->
+<TABLE border=0 cellspacing=0 cellpadding=3>
+  <TR><TD class="tiled" height=21 colspan=7>&nbsp;</TD></TR>
+  <TR>
+    <TD class="thumb">&nbsp;</TD>
+    <TD class="thumb">
+      <A href="1.shtml"><IMG src=".thumb_violin3*4.de.marca:sielam.jpg" width=87 height=130 alt="violin3/4 de marca:Sielam  precio 350 euros (con arco y funda)" title="violin3/4 de marca:Sielam  precio 350 euros (con arco y funda)" border=0></A></TD>
+    <TD class="thumb">
+      <A href="2.shtml"><IMG src=".thumb_violin.3*4.de.marca:tenor.jpg" width=87 height=130 alt="violin3/4 de marca:Tenor  precio:490 euros" title="violin3/4 de marca:Tenor  precio:490 euros" border=0></A></TD>
+    <TD class="thumb">
+      <A href="3.shtml"><IMG src=".thumb_violon4*4.de.marca:sielam.jpg" width=87 height=130 alt="violon4/4 de marca:sielam  precio: 360 euros(con arco y funda)" title="violon4/4 de marca:sielam  precio: 360 euros(con arco y funda)" border=0></A></TD>
+    <TD class="thumb">
+      <A href="4.shtml"><IMG src=".thumb_violon4*4.de.marca:tenor.jpg" width=87 height=130 alt="violon4/4 de marca:tenor precio: 550 euros" title="violon4/4 de marca:tenor precio: 550 euros" border=0></A></TD>
+    <TD class="thumb">
+      <A href="5.shtml"><IMG src=".thumb_violin4*4.tcheco.jpg" width=87 height=130 alt="violin4/4  Tcheco mitad del siglo XX" title="violin4/4  Tcheco mitad del siglo XX" border=0></A></TD>
+    <TD class="thumb">&nbsp;</TD>
+  </TR>
+  <TR><TD class="tiled" height=21 colspan=7>&nbsp;</TD></TR>
+</TABLE>
+<BR>
+<TABLE border=0 cellspacing=0 cellpadding=3>
+  <TR><TD class="tiled" height=21 colspan=7>&nbsp;</TD></TR>
+  <TR>
+    <TD class="thumb">&nbsp;</TD>
+    <TD class="thumb">
+      <A href="6.shtml"><IMG src=".thumb_violin4*4:mediofino.jpg" width=87 height=130 alt="violin4/4: mediofino, primera mitad del siglo XX" title="violin4/4: mediofino, primera mitad del siglo XX" border=0></A></TD>
+    <TD class="thumb">
+      <A href="7.shtml"><IMG src=".thumb_violin4*4.etiqueta:Paul.Beusher.jpg" width=87 height=130 alt="violin4/4 de Mirecourt, principios del siglo XX, con etiqueta:Paul Beusher precio: 900 euros" title="violin4/4 de Mirecourt, principios del siglo XX, con etiqueta:Paul Beusher precio: 900 euros" border=0></A></TD>
+    <TD class="thumb">
+      <A href="8.shtml"><IMG src=".thumb_violin4*4.firmado.collenot.jpg" width=87 height=130 alt="violin4/4 Frances, principios del siglo XX, con etiqueta: collenot fils  precio:3000 euros" title="violin4/4 Frances, principios del siglo XX, con etiqueta: collenot fils  precio:3000 euros" border=0></A></TD>
+    <TD class="thumb">
+      <A href="9.shtml"><IMG src=".thumb_violin4*4.firmado:chipot.vuillaume.jpg" width=87 height=130 alt="violin4/4 principio del siglo XX con etiquta:Chipot-Vuillaume" title="violin4/4 principio del siglo XX con etiquta:Chipot-Vuillaume" border=0></A></TD>
+    <TD class="thumb">
+      <A href="10.shtml"><IMG src=".thumb_violon4*4.firmado:julien.schneider.jpg" width=87 height=130 alt="violon4/4 del taller Schneider-Legros precio: 3000 euros" title="violon4/4 del taller Schneider-Legros precio: 3000 euros" border=0></A></TD>
+    <TD class="thumb">&nbsp;</TD>
+  </TR>
+  <TR><TD class="tiled" height=21 colspan=7>&nbsp;</TD></TR>
+</TABLE>
+<BR>
+<TABLE border=0 cellspacing=0 cellpadding=3>
+  <TR><TD class="tiled" height=21 colspan=3>&nbsp;</TD></TR>
+  <TR>
+    <TD class="thumb">&nbsp;</TD>
+    <TD class="thumb">
+      <A href="11.shtml"><IMG src=".thumb_violin4*4.firmado.Matthieu.Legros.jpg" width=87 height=130 alt="violin4/4 del taller Schneider-Legros  precio: 3000 euros" title="violin4/4 del taller Schneider-Legros  precio: 3000 euros" border=0></A></TD>
+    <TD class="thumb">&nbsp;</TD>
+  </TR>
+  <TR><TD class="tiled" height=21 colspan=3>&nbsp;</TD></TR>
+</TABLE>
+<BR>
+    <!-- **** please do NOT modify the previous line or above it **** -->
+    </DIV>
+
+    <P class="small">created with
+       <A href="http://www.stanford.edu/~epop/igal">igal</A></P>
+<!--#include virtual="/footer.shtml"-->
+
+
+  </BODY>
+</HTML>
+

@@ -1,0 +1,47 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<HTML>
+  <HEAD>
+    <META http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <META name="generator" content="igal 1.4 freshmeat.net/projects/igal">
+    <TITLE>violon4*4.firmado:julien.schneider</TITLE>
+    <LINK rel="stylesheet" type="text/css" href="../style.css">
+    <LINK rel="contents" href="index.shtml">
+    <LINK rel="next" href="1.shtml" title="">
+    <LINK rel="previous" href="16.shtml" title="violon4/4 de marca:tenor">
+    <SCRIPT type="text/javascript" language="javascript" defer>
+       <!--
+       if (document.images)    {
+          Image1          = new Image();
+          Image1.src      = ".slide_beusher.jpg";
+       }       //-->   
+    </SCRIPT>
+  </HEAD>
+
+  <BODY>
+<!--#config errmsg=""-->
+<!--#include virtual="/header.shtml"-->
+<!--#include virtual="/menu.html"-->
+<!--#include virtual="/menuinst.html"-->
+<DIV class="menu2">
+      <A href="index.shtml">Index</A> &nbsp; &nbsp; &nbsp;
+      <A href="16.shtml" title="violon4/4 de marca:tenor">&lt;&lt; Prev</A>&nbsp; &nbsp;
+      <A href="1.shtml" title="">Next &gt;&gt;</A>
+</div>
+<div id="corps">
+    <DIV class="center">
+      <TABLE bgcolor="#ffffff" cellspacing=0 cellpadding=4>
+        <TR>
+          <TD class="slide">
+            <A href="violon4*4.firmado:julien.schneider.jpg"><IMG src=".slide_violon4*4.firmado:julien.schneider.jpg" width=300 height=450 alt="violon4*4.firmado:julien.schneider" title="click to see full-size" border=0></a>
+          </TD>
+        </TR>
+      </TABLE>
+
+      <P class="center">violon4/4 firmado:Julien Schneider&nbsp;&nbsp;&nbsp;(17/17)</P>
+     <!--#include virtual="violon4*4.firmado:julien.schneider.inc"-->
+    </DIV>
+</div>
+<!--#include virtual="/footer.shtml"-->
+  </BODY>
+</HTML>

@@ -1,0 +1,82 @@
+
+*** Modified files in JOE when it aborted on Wed Oct 12 16:53:36 2005
+*** JOE was aborted by signal 1
+
+*** File '.captions'
+# This is igal's .captions file, first generated Fri Oct  7 23:07:20 2005.
+# To the left of the separator are the image file names.  Enter your captions
+# on the right side, one per line.  The captions may include HTML tags.
+# To add any comments to this file or to exclude any images from the slide 
+# show, add a # sign at the beginning of their respective lines.  You may
+# also change the order of images in your slide show at this time.
+
+
+ 
+
+ 
+violin.3*4.de.marca:tenor.jpg ----  violin3/4 de marca:Tenor  precio: 500 euros (violin solo)
+violin3*4.de.marca:sielam.jpg ---- violin3/4 de marca:sielam precio:350 euros (con arco y funda)
+violin4*4.etiqueta:Paul.Beusher.jpg ---- violin4/4 de Mirecourt principios del siglo XX con etiqueta:Paul Beusher precio:900euros 
+violin4*4.firmado.Matthieu.Legros.jpg ---- violin4/4 del taller Schneider-Legros  precio: 3000¤
+violin4*4.firmado.collenot.jpg ---- violin4/4 firmado collenot  precio:3000¤
+violin4*4.firmado:chipot.vuillaume.jpg ---- violin4/4 firmado:Chipot Vuillaume
+violin4*4.tcheco.jpg ---- violin4/4: tcheco
+violin4*4:mediofino.jpg ---- violin4/4: mediofino
+violon4*4.de.marca:sielam.jpg ---- violon4/4 de marca:sielam  precio: 360¤(con arco y funda) 
+violon4*4.de.marca:tenor.jpg ---- violon4/4 de marca:tenor
+violon4*4.firmado:julien.schneider.jpg ---- violon4/4 firmado:Julien Schneider
+
+
+*** File '(Unnamed)'
+.captions
+.captions
+.captions
+.captions
+.captions
+.captions
+.captions
+.captions
+.captions
+taller.shtml.es
+.captions
+
+*** Modified files in JOE when it aborted on Wed Oct 12 17:10:01 2005
+*** JOE was aborted by signal 1
+
+*** File '.captions'
+# This is igal's .captions file, first generated Fri Oct  7 23:07:20 2005.
+# To the left of the separator are the image file names.  Enter your captions
+# on the right side, one per line.  The captions may include HTML tags.
+# To add any comments to this file or to exclude any images from the slide 
+# show, add a # sign at the beginning of their respective lines.  You may
+# also change the order of images in your slide show at this time.
+
+
+ 
+
+ 
+violin.3*4.de.marca:tenor.jpg ----  violin3/4 de marca:Tenor  precio:500 euros
+violin3*4.de.marca:sielam.jpg ---- violin3/4 de marca:Sielam  precio 350 euros (con arco y funda)
+violin4*4.etiqueta:Paul.Beusher.jpg ---- violin4/4 de Mirecourt, principios del siglo XX, con etiqueta:Paul Beusher precio: 900 euros 
+violin4*4.firmado.Matthieu.Legros.jpg ---- violin4/4 del taller Schneider-Legros  precio: 3000 euros
+violin4*4.firmado.collenot.jpg ---- violin4/4 Frances, principios del siglo XX, con etiqueta: collenot fils  precio:3000 euros
+violin4*4.firmado:chipot.vuillaume.jpg ---- violin4/4 Frances pri firmado:Chipot Vuillaume
+violin4*4.tcheco.jpg ---- violin4/4: tcheco
+violin4*4:mediofino.jpg ---- violin4/4: mediofino
+violon4*4.de.marca:sielam.jpg ---- violon4/4 de marca:sielam  precio: 360¤(con arco y funda) 
+violon4*4.de.marca:tenor.jpg ---- violon4/4 de marca:tenor
+violon4*4.firmado:julien.schneider.jpg ---- violon4/4 firmado:Julien Schneider
+
+
+*** File '(Unnamed)'
+.captions
+.captions
+.captions
+.captions
+.captions
+.captions
+.captions
+taller.shtml.es
+.captions
+.captions
+.captions
